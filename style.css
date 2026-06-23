@@ -10,9 +10,11 @@ body {
 }
 
 #nav-bar {
-    margin: 20px auto;
+    margin-top: 15px;
+    margin-right: 20px;
     padding: 0;
     max-width: 900px;
+    float: right;
 }
 
 #nav-bar ul {
